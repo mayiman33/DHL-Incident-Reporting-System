@@ -1,0 +1,27 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="ReadDriveFiles" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:ui="http://schemas.uipath.com/workflow/activities">
+  <Sequence DisplayName="Read Google Drive files and Excel manifest">
+    <TryCatch DisplayName="Read Google Drive files and Excel manifest - Try/Catch">
+      <TryCatch.Try>
+        <Sequence DisplayName="Read Google Drive files and Excel manifest activities">
+          <WriteLine Text="UiPath Google Drive Scope authenticates the connected Google account through OAuth / Orchestrator asset credentials." />
+          <WriteLine Text="UiPath Google Workspace Drive For Each File/Folder reads the configured Google Drive folder." />
+          <WriteLine Text="UiPath Download File stores each TXT/PDF/DOCX/PNG/JPG source in InputDrive." />
+          <ui:InvokePowerShell DisplayName="Real Google OAuth / Drive API sync through Web API" CommandText="&amp; '.\Scripts\DHLIncidentRPA.ps1' -Mode GoogleDriveApiSync -ConfigPath '.\DataConfig.json'" IsScript="False" />
+          <WriteLine Text="UiPath Read Range / Workbook Read Range loads intake-manifest.xlsx or CSV when available." />
+          <ui:InvokePowerShell DisplayName="Read Google Drive files and Excel manifest" CommandText="&amp; '.\Scripts\DHLIncidentRPA.ps1' -Mode ReadDriveFiles -ConfigPath '.\DataConfig.json'" IsScript="False" />
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="x:Exception">
+          <ActivityAction x:TypeArguments="x:Exception">
+            <ActivityAction.Argument><DelegateInArgument x:TypeArguments="x:Exception" Name="exception" /></ActivityAction.Argument>
+            <Sequence DisplayName="Catch: Take Screenshot and Save Image">
+              <WriteLine Text="Catch block entered. UiPath Take Screenshot -&gt; Save Image is executed and log is written." />
+              <ui:InvokePowerShell DisplayName="Take Screenshot and Save Image" CommandText="&amp; '.\Scripts\DHLIncidentRPA.ps1' -Mode TakeScreenshotSaveImage -ConfigPath '.\DataConfig.json'" IsScript="False" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+  </Sequence>
+</Activity>

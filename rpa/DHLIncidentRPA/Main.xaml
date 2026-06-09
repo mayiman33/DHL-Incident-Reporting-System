@@ -1,0 +1,34 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:ui="http://schemas.uipath.com/workflow/activities">
+  <Sequence DisplayName="DHL Incident RPA Main - full Google Drive to Web API automation">
+    <TryCatch DisplayName="Run ingestion with Try/Catch, screenshot, logs and summary email">
+      <TryCatch.Try>
+        <Sequence DisplayName="Normal processing">
+          <ui:InvokeWorkflowFile DisplayName="Login to secured web API" WorkflowFileName="LoginApi.xaml" />
+          <ui:InvokeWorkflowFile DisplayName="Read new files from Google Drive folder" WorkflowFileName="ReadDriveFiles.xaml" />
+          <ui:InvokeWorkflowFile DisplayName="Check 14-day duplicate ledger" WorkflowFileName="DuplicateCheck.xaml" />
+          <ui:InvokeWorkflowFile DisplayName="Generate structured incident draft" WorkflowFileName="GenerateDraft.xaml" />
+          <ui:InvokeWorkflowFile DisplayName="Create incident draft and attach source" WorkflowFileName="CreateIncident.xaml" />
+          <ui:InvokeWorkflowFile DisplayName="Update web application status" WorkflowFileName="UpdateStatus.xaml" />
+          <ui:InvokeWorkflowFile DisplayName="Write local and API execution log" WorkflowFileName="WriteExecutionLog.xaml" />
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="x:Exception">
+          <ActivityAction x:TypeArguments="x:Exception">
+            <ActivityAction.Argument><DelegateInArgument x:TypeArguments="x:Exception" Name="exception" /></ActivityAction.Argument>
+            <Sequence DisplayName="Failure handler">
+              <WriteLine Text="RPA run failed. Capturing screenshot and writing failure log." />
+              <ui:InvokePowerShell DisplayName="Take screenshot on failure" CommandText="&amp; '.\Scripts\DHLIncidentRPA.ps1' -Mode TakeFailureScreenshot -ConfigPath '.\DataConfig.json'" IsScript="False" />
+              <ui:InvokeWorkflowFile DisplayName="Write failure execution log" WorkflowFileName="WriteExecutionLog.xaml" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+      <TryCatch.Finally>
+        <Sequence DisplayName="Always send admin summary">
+          <ui:InvokeWorkflowFile DisplayName="Send created/updated/duplicate/failed summary email" WorkflowFileName="SendSummaryEmail.xaml" />
+        </Sequence>
+      </TryCatch.Finally>
+    </TryCatch>
+  </Sequence>
+</Activity>

@@ -1,0 +1,25 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="CreateIncident" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:ui="http://schemas.uipath.com/workflow/activities">
+  <Sequence DisplayName="HTTP Request create incident and attach file">
+    <TryCatch DisplayName="HTTP Request create incident and attach file - Try/Catch">
+      <TryCatch.Try>
+        <Sequence DisplayName="HTTP Request create incident and attach file activities">
+          <WriteLine Text="UiPath HTTP Request POST /api/incidents creates a draft incident with RPA GENERATED metadata." />
+          <WriteLine Text="UiPath HTTP Request multipart upload attaches the source file or screenshot to the web incident." />
+          <WriteLine Text="UiPath writes Duplicate Check and Linked Knowledge evidence into the incident record." />
+          <ui:InvokePowerShell DisplayName="HTTP Request create incident and attach file" CommandText="&amp; '.\Scripts\DHLIncidentRPA.ps1' -Mode CreateIncident -ConfigPath '.\DataConfig.json'" IsScript="False" />
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="x:Exception">
+          <ActivityAction x:TypeArguments="x:Exception">
+            <ActivityAction.Argument><DelegateInArgument x:TypeArguments="x:Exception" Name="exception" /></ActivityAction.Argument>
+            <Sequence DisplayName="Catch: Take Screenshot and Save Image">
+              <WriteLine Text="Catch block entered. UiPath Take Screenshot -&gt; Save Image is executed and log is written." />
+              <ui:InvokePowerShell DisplayName="Take Screenshot and Save Image" CommandText="&amp; '.\Scripts\DHLIncidentRPA.ps1' -Mode TakeScreenshotSaveImage -ConfigPath '.\DataConfig.json'" IsScript="False" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+  </Sequence>
+</Activity>

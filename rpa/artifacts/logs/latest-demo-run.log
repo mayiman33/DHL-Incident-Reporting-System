@@ -1,0 +1,8 @@
+[INFO] Reading files from Google Drive intake folder
+[INFO] File found: damage_photo_001.jpg
+[INFO] Duplicate check passed
+[INFO] Creating incident in web application
+[INFO] Uploading attachment metadata
+[INFO] Updating status to draft
+[INFO] Writing logs
+[INFO] Sending summary email to admin@dhl.com

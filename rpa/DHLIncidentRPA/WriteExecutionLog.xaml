@@ -1,0 +1,24 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="WriteExecutionLog" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:ui="http://schemas.uipath.com/workflow/activities">
+  <Sequence DisplayName="Write local/API execution logs">
+    <TryCatch DisplayName="Write local/API execution logs - Try/Catch">
+      <TryCatch.Try>
+        <Sequence DisplayName="Write local/API execution logs activities">
+          <WriteLine Text="UiPath Write Text File writes Logs/rpa_run_*.log and Logs/rpa_run_*.json." />
+          <WriteLine Text="UiPath HTTP Request POST /api/automation/log sends totals, duplicate result, screenshot URL and activity evidence to the Web UI." />
+          <ui:InvokePowerShell DisplayName="Write local/API execution logs" CommandText="&amp; '.\Scripts\DHLIncidentRPA.ps1' -Mode WriteExecutionLog -ConfigPath '.\DataConfig.json'" IsScript="False" />
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="x:Exception">
+          <ActivityAction x:TypeArguments="x:Exception">
+            <ActivityAction.Argument><DelegateInArgument x:TypeArguments="x:Exception" Name="exception" /></ActivityAction.Argument>
+            <Sequence DisplayName="Catch: Take Screenshot and Save Image">
+              <WriteLine Text="Catch block entered. UiPath Take Screenshot -&gt; Save Image is executed and log is written." />
+              <ui:InvokePowerShell DisplayName="Take Screenshot and Save Image" CommandText="&amp; '.\Scripts\DHLIncidentRPA.ps1' -Mode TakeScreenshotSaveImage -ConfigPath '.\DataConfig.json'" IsScript="False" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+  </Sequence>
+</Activity>

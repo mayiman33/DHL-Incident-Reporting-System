@@ -1,0 +1,2380 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alice Support",
+      "email": "agent@dhl-demo.com",
+      "password": "Password123!",
+      "role": "agent",
+      "active": true,
+      "createdAt": "2026-04-10T09:00:00.000Z"
+    },
+    {
+      "id": "u2",
+      "name": "Brian Review",
+      "email": "reviewer@dhl-demo.com",
+      "password": "Password123!",
+      "role": "reviewer",
+      "active": true,
+      "createdAt": "2026-04-10T09:10:00.000Z"
+    },
+    {
+      "id": "u3",
+      "name": "Maya Manager",
+      "email": "manager@dhl-demo.com",
+      "password": "Password123!",
+      "role": "manager",
+      "active": true,
+      "createdAt": "2026-04-10T09:20:00.000Z"
+    },
+    {
+      "id": "u4",
+      "name": "System Bot",
+      "email": "bot@dhl-demo.com",
+      "password": "Password123!",
+      "role": "bot",
+      "active": true,
+      "createdAt": "2026-04-10T09:25:00.000Z"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "inc_00534d2b",
+      "title": "Delivery delay",
+      "summary": "Delivery delay Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDRESS A",
+      "description": "Customer email dated May requesting urgent address change for shipment MY44567789.\nOriginal address was residential in Shah Alam, new address communicated via email is customers office in PJ.\nEmail subject reads: PLEASE UPDATE DELIVERY ADDRESS ASAP.\nSystem shows address update was never applied.\nParcel delivered to old address on May and signed by unknown person.\nWhatsApp message from recipient says, already told agent yesterday to change address, why still sent there Phone log from support agent indicates call on May where agent noted address change requested escalate to ops.\nNo ticket was created.\nWarehouse handwritten note: Address updated verbally Not in system.\nCustomer now claims parcel missing and DHL responsible.\nCustomer also asks why email was ignored.\nData spread across email, WhatsApp, call notes, and physical handwritten notes.",
+      "incidentType": "Delay",
+      "priority": "Critical",
+      "status": "draft",
+      "department": "Operations",
+      "tags": [
+        "delivery",
+        "delay",
+        "customer",
+        "email",
+        "dated",
+        "may",
+        "requesting",
+        "urgent"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Check the latest tracking scan and confirm where the parcel was last seen.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_2",
+          "text": "Contact the responsible hub or team and request a clear action update.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_3",
+          "text": "Reply to the customer with the next step and expected follow-up time.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_4",
+          "text": "Escalate to a supervisor immediately if there is a loss risk or severe complaint.",
+          "completed": false,
+          "completedAt": null
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att_hm9ata7g",
+          "originalName": "Customer email dated 5 May requesti.txt",
+          "filename": "1779599175529-307475732.txt",
+          "mimeType": "text/plain",
+          "size": 904,
+          "url": "/uploads/1779599175529-307475732.txt",
+          "category": "file",
+          "extractedTextPreview": "Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDR",
+          "imageAnalysis": null
+        }
+      ],
+      "createdBy": {
+        "id": "portal",
+        "name": "email dated",
+        "email": "message from recipient says,"
+      },
+      "sourceChannel": "Customer Portal",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-05-31T05:06:15.543Z",
+      "overdueAt": "2026-05-31T05:06:15.543Z",
+      "legalWarningAt": "2026-05-31T05:06:15.543Z",
+      "isOverdue": false,
+      "legalDeadlineWarning": false,
+      "slaRiskLevel": "normal",
+      "escalationLevel": 0,
+      "claimStatus": "claim_pending",
+      "claimAmountSuggested": 0,
+      "suggestedCompensation": 0,
+      "compensationRuleRef": "rule_delay_v1",
+      "compensationExplanation": "Delay cases suggest a shipping-fee-based goodwill compensation.",
+      "insured": false,
+      "shippingFee": 0,
+      "declaredValue": 0,
+      "customerName": "email dated",
+      "customerContact": "message from recipient says,",
+      "orderNumber": "",
+      "trackingNumber": "",
+      "addressFragment": "change for shipment MY44567789",
+      "customerSentiment": "neutral",
+      "priorityHint": "Critical",
+      "translations": {},
+      "specialIssueReason": "",
+      "flaggedReason": "",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": [
+          {
+            "level": "info",
+            "type": "knowledge_link",
+            "message": "Linked to 4 published knowledge item(s) for reviewer validation.",
+            "evidence": "Address issue handling, Delay case follow-up reply, Damaged parcel claim checklist, Lost parcel compensation rule"
+          }
+        ],
+        "linkedKnowledge": [
+          {
+            "id": "kb_1004",
+            "title": "Address issue handling",
+            "kind": "faq",
+            "status": "published",
+            "score": 10,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "address",
+              "address",
+              "address",
+              "still",
+              "delivery",
+              "address"
+            ]
+          },
+          {
+            "id": "kb_1001",
+            "title": "Delay case follow-up reply",
+            "kind": "standard_reply",
+            "status": "published",
+            "score": 8,
+            "reason": "Incident type match + keyword overlap",
+            "matchedKeywords": [
+              "delay",
+              "delay",
+              "update",
+              "delay",
+              "delay"
+            ]
+          },
+          {
+            "id": "kb_1002",
+            "title": "Damaged parcel claim checklist",
+            "kind": "faq",
+            "status": "published",
+            "score": 2,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "delivery",
+              "warehouse"
+            ]
+          },
+          {
+            "id": "kb_1003",
+            "title": "Lost parcel compensation rule",
+            "kind": "compensation_rule",
+            "status": "published",
+            "score": 1,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "shipment"
+            ]
+          }
+        ]
+      },
+      "duplicateHash": "ab9496107ddb1c8865750d40c0722d7b151eebda86a43137b268f4eb982b2d92",
+      "history": [
+        {
+          "timestamp": "2026-05-24T05:06:15.543Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Customer Portal",
+          "notes": "Created from customer portal self-service form and sent to the agent queue."
+        },
+        {
+          "timestamp": "2026-05-24T05:07:15.775Z",
+          "action": "updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Alice Support",
+          "notes": "Report content updated."
+        }
+      ],
+      "handlingNotes": [],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": false,
+      "managerAlerted": false,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "",
+      "reviewedAt": "",
+      "version": 2,
+      "createdAt": "2026-05-24T05:06:15.543Z",
+      "updatedAt": "2026-05-24T05:07:15.775Z"
+    },
+    {
+      "id": "inc_342de9e0",
+      "title": "Delivery delay",
+      "summary": "Delivery delay Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDRESS A",
+      "description": "Customer email dated May requesting urgent address change for shipment MY44567789.\r\nOriginal address was residential in Shah Alam, new address communicated via email is customers office in PJ.\r\nEmail subject reads: PLEASE UPDATE DELIVERY ADDRESS ASAP.\r\nSystem shows address update was never applied.\r\nParcel delivered to old address on May and signed by unknown person.\r\nWhatsApp message from recipient says, already told agent yesterday to change address, why still sent there Phone log from support agent indicates call on May where agent noted address change requested escalate to ops.\r\nNo ticket was created.\r\nWarehouse handwritten note: Address updated verbally Not in system.\r\nCustomer now claims parcel missing and DHL responsible.\r\nCustomer also asks why email was ignored.\r\nData spread across email, WhatsApp, call notes, and physical handwritten notes.",
+      "incidentType": "Delay",
+      "priority": "Critical",
+      "status": "draft",
+      "department": "Operations",
+      "tags": [
+        "delivery",
+        "delay",
+        "customer",
+        "email",
+        "dated",
+        "may",
+        "requesting",
+        "urgent"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Check the latest tracking scan and confirm where the parcel was last seen.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_2",
+          "text": "Contact the responsible hub or team and request a clear action update.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_3",
+          "text": "Reply to the customer with the next step and expected follow-up time.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_4",
+          "text": "Escalate to a supervisor immediately if there is a loss risk or severe complaint.",
+          "completed": false,
+          "completedAt": null
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att_kd3s13w5",
+          "originalName": "Customer email dated 5 May requesti.txt",
+          "filename": "1779549630288-18130765.txt",
+          "mimeType": "text/plain",
+          "size": 904,
+          "url": "/uploads/1779549630288-18130765.txt",
+          "category": "file",
+          "extractedTextPreview": "Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDR",
+          "imageAnalysis": null
+        }
+      ],
+      "createdBy": {
+        "id": "portal",
+        "name": "email dated",
+        "email": "message from recipient says,"
+      },
+      "sourceChannel": "Customer Portal",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-05-30T15:20:30.299Z",
+      "overdueAt": "2026-05-30T15:20:30.299Z",
+      "legalWarningAt": "2026-05-30T15:20:30.299Z",
+      "isOverdue": false,
+      "legalDeadlineWarning": false,
+      "slaRiskLevel": "normal",
+      "escalationLevel": 0,
+      "claimStatus": "claim_pending",
+      "claimAmountSuggested": 0,
+      "suggestedCompensation": 0,
+      "compensationRuleRef": "rule_delay_v1",
+      "compensationExplanation": "Delay cases suggest a shipping-fee-based goodwill compensation.",
+      "insured": false,
+      "shippingFee": 0,
+      "declaredValue": 0,
+      "customerName": "email dated",
+      "customerContact": "message from recipient says,",
+      "orderNumber": "",
+      "trackingNumber": "",
+      "addressFragment": "change for shipment MY44567789",
+      "customerSentiment": "neutral",
+      "priorityHint": "Critical",
+      "translations": {},
+      "specialIssueReason": "",
+      "flaggedReason": "",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": []
+      },
+      "duplicateHash": "ab9496107ddb1c8865750d40c0722d7b151eebda86a43137b268f4eb982b2d92",
+      "history": [
+        {
+          "timestamp": "2026-05-23T15:20:30.299Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Customer Portal",
+          "notes": "Created from customer portal self-service form and sent to the agent queue."
+        }
+      ],
+      "handlingNotes": [],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": false,
+      "managerAlerted": false,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "",
+      "reviewedAt": "",
+      "version": 1,
+      "createdAt": "2026-05-23T15:20:30.299Z",
+      "updatedAt": "2026-05-23T15:20:30.299Z"
+    },
+    {
+      "id": "inc_047516fe",
+      "title": "Delivery delay",
+      "summary": "Delivery delay Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDRESS A",
+      "description": "Customer email dated May requesting urgent address change for shipment MY44567789.\r\nOriginal address was residential in Shah Alam, new address communicated via email is customers office in PJ.\r\nEmail subject reads: PLEASE UPDATE DELIVERY ADDRESS ASAP.\r\nSystem shows address update was never applied.\r\nParcel delivered to old address on May and signed by unknown person.\r\nWhatsApp message from recipient says, already told agent yesterday to change address, why still sent there Phone log from support agent indicates call on May where agent noted address change requested escalate to ops.\r\nNo ticket was created.\r\nWarehouse handwritten note: Address updated verbally Not in system.\r\nCustomer now claims parcel missing and DHL responsible.\r\nCustomer also asks why email was ignored.\r\nData spread across email, WhatsApp, call notes, and physical handwritten notes.",
+      "incidentType": "Delay",
+      "priority": "Critical",
+      "status": "reviewed",
+      "department": "Operations",
+      "tags": [
+        "delivery",
+        "delay",
+        "customer",
+        "email",
+        "dated",
+        "may",
+        "requesting",
+        "urgent"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Check the latest tracking scan and confirm where the parcel was last seen.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_2",
+          "text": "Contact the responsible hub or team and request a clear action update.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_3",
+          "text": "Reply to the customer with the next step and expected follow-up time.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_4",
+          "text": "Escalate to a supervisor immediately if there is a loss risk or severe complaint.",
+          "completed": false,
+          "completedAt": null
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att_85s3jjh9",
+          "originalName": "Customer email dated 5 May requesti.txt",
+          "filename": "1777630639259-16254909.txt",
+          "mimeType": "text/plain",
+          "size": 904,
+          "url": "/uploads/1777630639259-16254909.txt",
+          "category": "file",
+          "extractedTextPreview": "Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDR",
+          "imageAnalysis": null
+        }
+      ],
+      "createdBy": {
+        "id": "u1",
+        "name": "Alice Support",
+        "email": "agent@dhl-demo.com"
+      },
+      "sourceChannel": "Customer Portal",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-05-08T10:19:52.765Z",
+      "overdueAt": "2026-05-08T10:19:52.765Z",
+      "legalWarningAt": "2026-05-08T10:19:52.765Z",
+      "isOverdue": true,
+      "legalDeadlineWarning": true,
+      "slaRiskLevel": "overdue",
+      "escalationLevel": 1,
+      "claimStatus": "claim_pending",
+      "claimAmountSuggested": 0,
+      "suggestedCompensation": 0,
+      "compensationRuleRef": "rule_delay_v1",
+      "compensationExplanation": "Delay cases suggest a shipping-fee-based goodwill compensation.",
+      "insured": false,
+      "shippingFee": 0,
+      "declaredValue": 0,
+      "customerName": "email dated",
+      "customerContact": "message from recipient says,",
+      "orderNumber": "",
+      "trackingNumber": "",
+      "addressFragment": "change for shipment MY44567789",
+      "customerSentiment": "neutral",
+      "priorityHint": "Critical",
+      "translations": {},
+      "specialIssueReason": "",
+      "flaggedReason": "",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": []
+      },
+      "duplicateHash": "ab9496107ddb1c8865750d40c0722d7b151eebda86a43137b268f4eb982b2d92",
+      "history": [
+        {
+          "timestamp": "2026-05-01T10:17:19.272Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Customer Portal",
+          "notes": "Created from customer portal self-service form and sent to the agent queue."
+        },
+        {
+          "timestamp": "2026-05-01T10:19:52.765Z",
+          "action": "status_changed",
+          "from": "draft",
+          "to": "reviewed",
+          "actor": "Alice Support",
+          "notes": "Customer portal report reviewed by agent."
+        }
+      ],
+      "handlingNotes": [],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": true,
+      "managerAlerted": true,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "",
+      "reviewedAt": "2026-05-01T10:19:52.765Z",
+      "version": 2,
+      "createdAt": "2026-05-01T10:17:19.272Z",
+      "updatedAt": "2026-05-01T10:19:52.765Z"
+    },
+    {
+      "id": "inc_6482e778",
+      "title": "Delivery delay",
+      "summary": "Delivery delay Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDRESS A",
+      "description": "Customer email dated May requesting urgent address change for shipment MY44567789.\nOriginal address was residential in Shah Alam, new address communicated via email is customers office in PJ.\nEmail subject reads: PLEASE UPDATE DELIVERY ADDRESS ASAP.\nSystem shows address update was never applied.\nParcel delivered to old address on May and signed by unknown person.\nWhatsApp message from recipient says, already told agent yesterday to change address, why still sent there Phone log from support agent indicates call on May where agent noted address change requested escalate to ops.\nNo ticket was created.\nWarehouse handwritten note: Address updated verbally Not in system.\nCustomer now claims parcel missing and DHL responsible.\nCustomer also asks why email was ignored.\nData spread across email, WhatsApp, call notes, and physical handwritten notes.",
+      "incidentType": "Delay",
+      "priority": "Critical",
+      "status": "reviewed",
+      "department": "Operations",
+      "tags": [
+        "delivery",
+        "delay",
+        "customer",
+        "email",
+        "dated",
+        "may",
+        "requesting",
+        "urgent"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Check the latest tracking scan and confirm where the parcel was last seen.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_2",
+          "text": "Contact the responsible hub or team and request a clear action update.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_3",
+          "text": "Reply to the customer with the next step and expected follow-up time.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_4",
+          "text": "Escalate to a supervisor immediately if there is a loss risk or severe complaint.",
+          "completed": false,
+          "completedAt": null
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att_n8vqvmwv",
+          "originalName": "Customer email dated 5 May requesti.txt",
+          "filename": "1777629984987-799511506.txt",
+          "mimeType": "text/plain",
+          "size": 904,
+          "url": "/uploads/1777629984987-799511506.txt",
+          "category": "file",
+          "extractedTextPreview": "Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDR",
+          "imageAnalysis": null
+        }
+      ],
+      "createdBy": {
+        "id": "u1",
+        "name": "Alice Support",
+        "email": "agent@dhl-demo.com"
+      },
+      "sourceChannel": "Customer Portal",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-05-08T10:07:26.137Z",
+      "overdueAt": "2026-05-08T10:07:26.137Z",
+      "legalWarningAt": "2026-05-08T10:07:26.137Z",
+      "isOverdue": true,
+      "legalDeadlineWarning": true,
+      "slaRiskLevel": "overdue",
+      "escalationLevel": 1,
+      "claimStatus": "claim_pending",
+      "claimAmountSuggested": 0,
+      "suggestedCompensation": 0,
+      "compensationRuleRef": "rule_delay_v1",
+      "compensationExplanation": "Delay cases suggest a shipping-fee-based goodwill compensation.",
+      "insured": false,
+      "shippingFee": 0,
+      "declaredValue": 0,
+      "customerName": "email dated",
+      "customerContact": "message from recipient says,",
+      "orderNumber": "",
+      "trackingNumber": "",
+      "addressFragment": "change for shipment MY44567789",
+      "customerSentiment": "neutral",
+      "priorityHint": "Critical",
+      "translations": {},
+      "specialIssueReason": "",
+      "flaggedReason": "",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": [
+          {
+            "level": "info",
+            "type": "knowledge_link",
+            "message": "Linked to 4 published knowledge item(s) for reviewer validation.",
+            "evidence": "Address issue handling, Delay case follow-up reply, Damaged parcel claim checklist, Lost parcel compensation rule"
+          }
+        ],
+        "linkedKnowledge": [
+          {
+            "id": "kb_1004",
+            "title": "Address issue handling",
+            "kind": "faq",
+            "status": "published",
+            "score": 10,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "address",
+              "address",
+              "address",
+              "still",
+              "delivery",
+              "address"
+            ]
+          },
+          {
+            "id": "kb_1001",
+            "title": "Delay case follow-up reply",
+            "kind": "standard_reply",
+            "status": "published",
+            "score": 8,
+            "reason": "Incident type match + keyword overlap",
+            "matchedKeywords": [
+              "delay",
+              "delay",
+              "update",
+              "delay",
+              "delay"
+            ]
+          },
+          {
+            "id": "kb_1002",
+            "title": "Damaged parcel claim checklist",
+            "kind": "faq",
+            "status": "published",
+            "score": 2,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "delivery",
+              "warehouse"
+            ]
+          },
+          {
+            "id": "kb_1003",
+            "title": "Lost parcel compensation rule",
+            "kind": "compensation_rule",
+            "status": "published",
+            "score": 1,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "shipment"
+            ]
+          }
+        ]
+      },
+      "duplicateHash": "ab9496107ddb1c8865750d40c0722d7b151eebda86a43137b268f4eb982b2d92",
+      "history": [
+        {
+          "timestamp": "2026-05-01T10:06:25.000Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Customer Portal",
+          "notes": "Created from customer portal self-service form and sent to the agent queue."
+        },
+        {
+          "timestamp": "2026-05-01T10:07:19.557Z",
+          "action": "updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Alice Support",
+          "notes": "Report content updated."
+        },
+        {
+          "timestamp": "2026-05-01T10:07:26.137Z",
+          "action": "status_changed",
+          "from": "draft",
+          "to": "reviewed",
+          "actor": "Alice Support",
+          "notes": "Customer portal report reviewed by agent."
+        }
+      ],
+      "handlingNotes": [],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": true,
+      "managerAlerted": true,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "",
+      "reviewedAt": "2026-05-01T10:07:26.137Z",
+      "version": 3,
+      "createdAt": "2026-05-01T10:06:25.000Z",
+      "updatedAt": "2026-05-01T10:07:26.137Z"
+    },
+    {
+      "id": "inc_rpa_visible_demo",
+      "title": "RPA imported damaged parcel evidence from Google Drive",
+      "summary": "A damaged parcel screenshot was ingested by RPA, checked against duplicate hashes, and converted into a draft incident.",
+      "description": "RPA read damage_photo_001.jpg from Google Drive intake folder. OCR/AI summary indicates damaged parcel packaging and customer complaint requiring operations follow-up.",
+      "incidentType": "Damaged",
+      "priority": "Critical",
+      "status": "reviewed",
+      "department": "Operations",
+      "tags": [
+        "rpa",
+        "google drive",
+        "damage photo",
+        "duplicate checked"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Review the RPA imported damaged parcel image.",
+          "completed": true,
+          "completedAt": "2026-05-01T09:53:23.293Z"
+        },
+        {
+          "id": "step_2",
+          "text": "Confirm shipment status with Operations.",
+          "completed": true,
+          "completedAt": "2026-05-01T09:53:28.100Z"
+        },
+        {
+          "id": "step_3",
+          "text": "Update customer with claim evidence requirements.",
+          "completed": true,
+          "completedAt": "2026-05-01T09:53:28.978Z"
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att_rpa_demo",
+          "originalName": "damage_photo_001.jpg",
+          "filename": "damage_photo_001.jpg",
+          "mimeType": "image/jpeg",
+          "size": 0,
+          "url": "",
+          "category": "damage_photo",
+          "extractedTextPreview": "Damaged parcel packaging visible.",
+          "imageAnalysis": {
+            "addressInfo": "",
+            "packageStatus": "Damaged visible",
+            "hasVisibleDamage": true,
+            "signoffText": ""
+          }
+        }
+      ],
+      "createdBy": {
+        "id": "u4",
+        "name": "System Bot",
+        "email": "bot@dhl-demo.com",
+        "role": "bot"
+      },
+      "sourceChannel": "RPA Import",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-05-08T02:30:00.000Z",
+      "overdueAt": "2026-05-08T02:30:00.000Z",
+      "legalWarningAt": "2026-05-08T02:30:00.000Z",
+      "isOverdue": true,
+      "legalDeadlineWarning": true,
+      "slaRiskLevel": "overdue",
+      "escalationLevel": 1,
+      "claimStatus": "claim_pending",
+      "claimAmountSuggested": 80,
+      "suggestedCompensation": 80,
+      "compensationRuleRef": "rule_damaged_v1",
+      "compensationExplanation": "Damaged parcel cases suggest partial value compensation or repair-equivalent support.",
+      "insured": true,
+      "shippingFee": 25,
+      "declaredValue": 200,
+      "customerName": "RPA Demo Customer",
+      "customerContact": "demo.customer@example.com",
+      "orderNumber": "ORD-RPA-001",
+      "trackingNumber": "JD0146000099999999",
+      "addressFragment": "",
+      "customerSentiment": "negative",
+      "priorityHint": "Critical",
+      "translations": {},
+      "specialIssueReason": "",
+      "flaggedReason": "",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": [],
+        "linkedKnowledge": [
+          {
+            "id": "kb_1002",
+            "title": "Damaged parcel claim checklist",
+            "kind": "faq",
+            "status": "published",
+            "score": 3,
+            "reason": "Seed linked knowledge evidence"
+          }
+        ]
+      },
+      "duplicateHash": "demo-rpa-hash-001",
+      "history": [
+        {
+          "at": "2026-05-01T02:30:00.000Z",
+          "by": "System Bot",
+          "action": "RPA created draft from Google Drive intake file"
+        },
+        {
+          "at": "2026-05-01T02:30:00.000Z",
+          "by": "System Bot",
+          "action": "Duplicate check passed for last 14 days"
+        },
+        {
+          "timestamp": "2026-05-01T09:53:23.293Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Review the RPA imported damaged parcel image. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T09:53:28.100Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Confirm shipment status with Operations. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T09:53:28.978Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Update customer with claim evidence requirements. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-24T05:09:39.267Z",
+          "action": "status_changed",
+          "from": "draft",
+          "to": "reviewed",
+          "actor": "Brian Review",
+          "notes": "Marked unresolved by review."
+        }
+      ],
+      "handlingNotes": [
+        {
+          "at": "2026-05-01T02:30:00.000Z",
+          "by": "System Bot",
+          "note": "RPA generated this draft. Manager can verify in Automation Dashboard."
+        }
+      ],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": true,
+      "managerAlerted": true,
+      "portalFeedback": null,
+      "rpa": {
+        "generated": true,
+        "runId": "log_rpa_visible_demo",
+        "source": "Google Drive",
+        "sourceFile": "damage_photo_001.jpg",
+        "createdByWorkflow": "DHLIncidentRPA/Main.xaml",
+        "screenshotUrl": "",
+        "logFileUrl": "/rpa-artifacts/logs/latest-demo-run.log"
+      },
+      "duplicateCheck": {
+        "status": "not_duplicate",
+        "checkedAt": "2026-05-01T02:30:00.000Z",
+        "rule": "Skip if same hash exists in the last 14 days",
+        "matchedIncidentId": ""
+      },
+      "sourceFile": "damage_photo_001.jpg",
+      "resolvedAt": "",
+      "reviewedAt": "2026-05-24T05:09:39.267Z",
+      "version": 5,
+      "createdAt": "2026-05-01T02:30:00.000Z",
+      "updatedAt": "2026-05-24T05:09:39.267Z"
+    },
+    {
+      "id": "inc_1001",
+      "title": "Tracking has not updated for three days and the customer fears the parcel is lost",
+      "summary": "The customer reported that the tracking page has not changed for three days and wants a clear action plan.",
+      "description": "The customer said the parcel status has not updated for three days. The customer is worried the parcel may be lost and asked for clear next steps and the next update time.",
+      "incidentType": "Delay",
+      "priority": "Critical",
+      "status": "reviewed",
+      "department": "Operations",
+      "tags": [
+        "tracking",
+        "delay",
+        "possible lost parcel"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Check the latest scan and confirm the parcel's last known location.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_2",
+          "text": "Request an urgent trace from the responsible hub.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_3",
+          "text": "Reply to the customer with the action plan and the next promised update time.",
+          "completed": false,
+          "completedAt": null
+        }
+      ],
+      "attachments": [],
+      "createdBy": {
+        "id": "u1",
+        "name": "Alice Support",
+        "email": "agent@dhl-demo.com"
+      },
+      "sourceChannel": "Email",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-04-25T08:30:00.000Z",
+      "overdueAt": "2026-04-25T08:30:00.000Z",
+      "legalWarningAt": "2026-04-25T08:30:00.000Z",
+      "isOverdue": true,
+      "legalDeadlineWarning": true,
+      "slaRiskLevel": "overdue",
+      "escalationLevel": 1,
+      "claimStatus": "claim_pending",
+      "claimAmountSuggested": 9,
+      "suggestedCompensation": 9,
+      "compensationRuleRef": "rule_delay_v1",
+      "compensationExplanation": "Delay cases suggest a shipping-fee-based goodwill compensation.",
+      "insured": false,
+      "shippingFee": 18,
+      "declaredValue": 120,
+      "customerName": "Daniel Lee",
+      "customerContact": "daniel.lee@example.com",
+      "orderNumber": "",
+      "trackingNumber": "DHL99881234",
+      "addressFragment": "Penang Hub route check",
+      "customerSentiment": "negative",
+      "priorityHint": "Critical",
+      "translations": {},
+      "specialIssueReason": "",
+      "flaggedReason": "",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": [],
+        "linkedKnowledge": [
+          {
+            "id": "kb_1002",
+            "title": "Damaged parcel claim checklist",
+            "kind": "faq",
+            "status": "published",
+            "score": 3,
+            "reason": "Seed linked knowledge evidence"
+          }
+        ]
+      },
+      "duplicateHash": "seed-1001",
+      "history": [
+        {
+          "timestamp": "2026-04-18T08:30:00.000Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Alice Support",
+          "notes": "Created from customer email."
+        },
+        {
+          "timestamp": "2026-04-18T09:15:00.000Z",
+          "action": "status_changed",
+          "from": "draft",
+          "to": "reviewed",
+          "actor": "Brian Review",
+          "notes": "Reviewed the wording and severity."
+        }
+      ],
+      "handlingNotes": [
+        {
+          "id": "note_seed_1",
+          "author": "Brian Review",
+          "role": "reviewer",
+          "note": "Urgent trace requested from responsible hub.",
+          "createdAt": "2026-04-18T09:20:00.000Z"
+        }
+      ],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": true,
+      "managerAlerted": true,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "",
+      "reviewedAt": "2026-04-18T09:15:00.000Z",
+      "version": 2,
+      "createdAt": "2026-04-18T08:30:00.000Z",
+      "updatedAt": "2026-04-18T09:15:00.000Z"
+    },
+    {
+      "id": "inc_1002",
+      "title": "Parcel delivered with visible box damage and customer asks about compensation",
+      "summary": "The customer received a parcel with visible outer-box damage and wants to know the handling and compensation process.",
+      "description": "The customer uploaded photos showing a torn parcel box and pressure marks on the contents. The customer asked how the claim will be handled and whether compensation is possible.",
+      "incidentType": "Damaged",
+      "priority": "Critical",
+      "status": "draft",
+      "department": "Customer Service",
+      "tags": [
+        "damage",
+        "claim",
+        "photo evidence"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Confirm the handover time and compare the damage photos with warehouse records.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_2",
+          "text": "Ask the station or warehouse for handling notes.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_3",
+          "text": "Reply with the required claim documents and expected timeline.",
+          "completed": false,
+          "completedAt": null
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att_seed_1002",
+          "originalName": "damage-photo-1.jpg",
+          "filename": "damage-photo-1.jpg",
+          "mimeType": "image/jpeg",
+          "size": 182234,
+          "url": "/uploads/damage-photo-1.jpg",
+          "category": "image",
+          "extractedTextPreview": "Outer box corner crushed. POD label visible.",
+          "imageAnalysis": {
+            "addressInfo": "",
+            "packageStatus": "Damaged visible",
+            "hasVisibleDamage": true,
+            "signoffText": "POD label visible."
+          }
+        }
+      ],
+      "createdBy": {
+        "id": "u1",
+        "name": "Alice Support",
+        "email": "agent@dhl-demo.com"
+      },
+      "sourceChannel": "WhatsApp",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-04-26T06:10:00.000Z",
+      "overdueAt": "2026-04-26T06:10:00.000Z",
+      "legalWarningAt": "2026-04-26T06:10:00.000Z",
+      "isOverdue": true,
+      "legalDeadlineWarning": true,
+      "slaRiskLevel": "overdue",
+      "escalationLevel": 1,
+      "claimStatus": "claim_pending",
+      "claimAmountSuggested": 140,
+      "suggestedCompensation": 140,
+      "compensationRuleRef": "rule_damaged_v1",
+      "compensationExplanation": "Damaged parcel cases suggest partial value compensation or repair-equivalent support.",
+      "insured": true,
+      "shippingFee": 22,
+      "declaredValue": 350,
+      "customerName": "Maria Tan",
+      "customerContact": "+60 12-889 7732",
+      "orderNumber": "ORD-482991",
+      "trackingNumber": "",
+      "addressFragment": "Customer uploaded parcel damage photos",
+      "customerSentiment": "negative",
+      "priorityHint": "Critical",
+      "translations": {
+        "zh": {
+          "title": "包裹外箱损坏，客户询问赔偿流程",
+          "summary": "客户收到包裹时发现外箱明显受损，正在询问索赔与赔偿流程。",
+          "description": "客户上传了受损照片，显示外箱撕裂且内件有压痕。客户希望了解处理方式、所需文件以及预计处理时间。"
+        }
+      },
+      "specialIssueReason": "",
+      "flaggedReason": "",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": [],
+        "linkedKnowledge": [
+          {
+            "id": "kb_1002",
+            "title": "Damaged parcel claim checklist",
+            "kind": "faq",
+            "status": "published",
+            "score": 3,
+            "reason": "Seed linked knowledge evidence"
+          }
+        ]
+      },
+      "duplicateHash": "seed-1002",
+      "history": [
+        {
+          "timestamp": "2026-04-19T06:10:00.000Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Alice Support",
+          "notes": "Created from customer complaint with photos."
+        }
+      ],
+      "handlingNotes": [],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": true,
+      "managerAlerted": false,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "",
+      "reviewedAt": "",
+      "version": 1,
+      "createdAt": "2026-04-19T06:10:00.000Z",
+      "updatedAt": "2026-04-19T06:10:00.000Z"
+    },
+    {
+      "id": "inc_1003",
+      "title": "Wrong delivery address saved in the order and courier cannot complete delivery",
+      "summary": "The courier reported that the saved delivery address is incomplete and the customer asked for a correction before the next attempt.",
+      "description": "The customer confirmed that the house number was missing from the saved address. The parcel is currently delayed until the address is corrected and confirmed to the station.",
+      "incidentType": "Address Issue",
+      "priority": "Medium",
+      "status": "published",
+      "department": "Last Mile",
+      "tags": [
+        "address correction",
+        "delivery attempt",
+        "customer update"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Confirm the full address with the customer.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_2",
+          "text": "Update the delivery notes for the station.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_3",
+          "text": "Send the corrected address and next attempt window to the customer.",
+          "completed": false,
+          "completedAt": null
+        }
+      ],
+      "attachments": [],
+      "createdBy": {
+        "id": "u2",
+        "name": "Brian Review",
+        "email": "reviewer@dhl-demo.com"
+      },
+      "sourceChannel": "Phone",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-04-24T03:00:00.000Z",
+      "overdueAt": "2026-04-24T03:00:00.000Z",
+      "legalWarningAt": "2026-04-24T03:00:00.000Z",
+      "isOverdue": false,
+      "legalDeadlineWarning": true,
+      "slaRiskLevel": "at_risk",
+      "escalationLevel": 0,
+      "claimStatus": "claim_approved",
+      "claimAmountSuggested": 3,
+      "suggestedCompensation": 3,
+      "compensationRuleRef": "rule_address_v1",
+      "compensationExplanation": "Address issue cases usually suggest limited goodwill compensation unless extra loss is proven.",
+      "insured": false,
+      "shippingFee": 15,
+      "declaredValue": 80,
+      "customerName": "",
+      "customerContact": "+60 17-520 9008",
+      "orderNumber": "",
+      "trackingNumber": "",
+      "addressFragment": "House number missing from Jalan Kenari 5",
+      "customerSentiment": "neutral",
+      "priorityHint": "Medium",
+      "translations": {},
+      "specialIssueReason": "",
+      "flaggedReason": "",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": []
+      },
+      "duplicateHash": "seed-1003",
+      "history": [
+        {
+          "timestamp": "2026-04-17T03:00:00.000Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Alice Support",
+          "notes": "Created from station call note."
+        },
+        {
+          "timestamp": "2026-04-17T07:45:00.000Z",
+          "action": "status_changed",
+          "from": "draft",
+          "to": "reviewed",
+          "actor": "Brian Review",
+          "notes": "Reviewed and approved the wording."
+        },
+        {
+          "timestamp": "2026-04-17T11:25:00.000Z",
+          "action": "status_changed",
+          "from": "reviewed",
+          "to": "published",
+          "actor": "Maya Manager",
+          "notes": "Published for reuse by the team."
+        }
+      ],
+      "handlingNotes": [],
+      "knowledgeCandidate": true,
+      "reviewerAlerted": false,
+      "managerAlerted": false,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "2026-04-17T11:25:00.000Z",
+      "reviewedAt": "2026-04-17T07:45:00.000Z",
+      "version": 3,
+      "createdAt": "2026-04-17T03:00:00.000Z",
+      "updatedAt": "2026-04-17T11:25:00.000Z"
+    },
+    {
+      "id": "inc_1004",
+      "title": "Customer says no delivery attempt was made even though tracking shows attempted delivery",
+      "summary": "The customer denied receiving a delivery attempt and asked for proof or a new delivery arrangement.",
+      "description": "Tracking shows an attempted delivery, but the customer said no courier arrived and no call was received. The customer wants the station to check the attempt details and arrange a new delivery if needed.",
+      "incidentType": "Other",
+      "priority": "Critical",
+      "status": "special_issue",
+      "department": "Customer Service",
+      "tags": [
+        "attempted delivery",
+        "proof request",
+        "redispatch"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Check the courier attempt notes and call record.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_2",
+          "text": "Confirm whether the proof of attempt is valid.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_3",
+          "text": "Escalate the disagreement for manager review if the attempt record is incomplete.",
+          "completed": false,
+          "completedAt": null
+        }
+      ],
+      "attachments": [],
+      "createdBy": {
+        "id": "u1",
+        "name": "Alice Support",
+        "email": "agent@dhl-demo.com"
+      },
+      "sourceChannel": "Email",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-04-23T10:00:00.000Z",
+      "overdueAt": "2026-04-23T10:00:00.000Z",
+      "legalWarningAt": "2026-04-23T10:00:00.000Z",
+      "isOverdue": true,
+      "legalDeadlineWarning": true,
+      "slaRiskLevel": "overdue",
+      "escalationLevel": 1,
+      "claimStatus": "claim_rejected",
+      "claimAmountSuggested": 9.5,
+      "suggestedCompensation": 9.5,
+      "compensationRuleRef": "rule_general_v1",
+      "compensationExplanation": "General cases suggest manual review with a limited goodwill baseline.",
+      "insured": false,
+      "shippingFee": 19,
+      "declaredValue": 90,
+      "customerName": "",
+      "customerContact": "complaint@example.com",
+      "orderNumber": "",
+      "trackingNumber": "",
+      "addressFragment": "Customer disputes delivery attempt at Bukit Jalil condo",
+      "customerSentiment": "negative",
+      "priorityHint": "Critical",
+      "translations": {},
+      "specialIssueReason": "Customer disputes the delivery attempt and the station record is incomplete.",
+      "flaggedReason": "Customer disputes the delivery attempt and the station record is incomplete.",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": []
+      },
+      "duplicateHash": "seed-1004",
+      "history": [
+        {
+          "timestamp": "2026-04-16T10:00:00.000Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Alice Support",
+          "notes": "Created from customer email."
+        },
+        {
+          "timestamp": "2026-04-16T12:20:00.000Z",
+          "action": "status_changed",
+          "from": "draft",
+          "to": "reviewed",
+          "actor": "Brian Review",
+          "notes": "Checked details before escalation."
+        },
+        {
+          "timestamp": "2026-04-16T12:50:00.000Z",
+          "action": "status_changed",
+          "from": "reviewed",
+          "to": "special_issue",
+          "actor": "Brian Review",
+          "notes": "Customer disputes the delivery attempt and the station record is incomplete."
+        }
+      ],
+      "handlingNotes": [],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": true,
+      "managerAlerted": true,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "",
+      "reviewedAt": "2026-04-16T12:20:00.000Z",
+      "version": 3,
+      "createdAt": "2026-04-16T10:00:00.000Z",
+      "updatedAt": "2026-04-16T12:50:00.000Z"
+    },
+    {
+      "id": "inc_dc8221b5",
+      "title": "Delivery delay",
+      "summary": "Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDRESS ASAP. System sho",
+      "description": "Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDRESS ASAP. System shows address update was never applied. Parcel delivered to old address on May and signed by unknown person. WhatsApp message from recipient says, already told agent yesterday to change address, why still sent there Phone log from support agent indicates call on May where agent noted address change requested escalate to ops. No ticket was created. Warehouse handwritten note: Address updated verbally Not in system. Customer now claims parcel missing and DHL responsible. Customer also asks why email was ignored. Data spread across email, WhatsApp, call notes, and physical handwritten notes. Customer WhatsApp message complains courier collected RM450 COD instead of RM250 shown on invoice. Customer attached photo of handwritten receipt. Email from finance later says system reflects RM450 COD amount. Warehouse note: COD sticker unclear, handwritten Caller wants refund of extra RM200 urgently. No clarity on who entered wrong COD amount",
+      "incidentType": "Delay",
+      "priority": "Critical",
+      "status": "reviewed",
+      "department": "Operations",
+      "tags": [
+        "customer",
+        "email",
+        "dated",
+        "may",
+        "requesting",
+        "urgent",
+        "address",
+        "change"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Check the latest tracking scan and confirm where the parcel was last seen.",
+          "completed": true,
+          "completedAt": "2026-05-01T10:10:05.345Z"
+        },
+        {
+          "id": "step_2",
+          "text": "Contact the responsible hub or team and request a clear action update.",
+          "completed": true,
+          "completedAt": "2026-05-01T10:10:06.636Z"
+        },
+        {
+          "id": "step_3",
+          "text": "Reply to the customer with the next step and expected follow-up time.",
+          "completed": true,
+          "completedAt": "2026-05-01T10:10:07.032Z"
+        },
+        {
+          "id": "step_4",
+          "text": "Escalate to a supervisor immediately if there is a loss risk or severe complaint.",
+          "completed": true,
+          "completedAt": "2026-05-01T10:10:07.409Z"
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att_2axqpma6",
+          "originalName": "Customer email dated 5 May requesti.txt",
+          "filename": "1777630086781-991208026.txt",
+          "mimeType": "text/plain",
+          "size": 904,
+          "url": "/uploads/1777630086781-991208026.txt",
+          "category": "file",
+          "extractedTextPreview": "Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDR",
+          "imageAnalysis": null,
+          "relativePath": "SampleData/Customer email dated 5 May requesti.txt"
+        },
+        {
+          "id": "att_47satjkf",
+          "originalName": "Customer WhatsApp message complains.txt",
+          "filename": "1777630086781-732336150.txt",
+          "mimeType": "text/plain",
+          "size": 358,
+          "url": "/uploads/1777630086781-732336150.txt",
+          "category": "file",
+          "extractedTextPreview": "Customer WhatsApp message complains courier collected RM450 COD instead of RM250 shown on invoice. Customer attached photo of handwritten receipt. Email from finance later says system reflects RM450 COD amount. Warehouse note: COD sticker u",
+          "imageAnalysis": null,
+          "relativePath": "SampleData/Customer WhatsApp message complains.txt"
+        },
+        {
+          "id": "att_r4ofedh4",
+          "originalName": "Incoming email from customer on 22.txt",
+          "filename": "1777630086782-801305359.txt",
+          "mimeType": "text/plain",
+          "size": 1389,
+          "url": "/uploads/1777630086782-801305359.txt",
+          "category": "file",
+          "extractedTextPreview": "Incoming email from customer on March with subject: Damaged parcel received unacceptable condition. Customer attaches images showing crushed DHL box, torn side panels, and bubble wrap exposed. Product inside appears to be coffee machine (cu",
+          "imageAnalysis": null,
+          "relativePath": "SampleData/Incoming email from customer on 22.txt"
+        }
+      ],
+      "createdBy": {
+        "id": "u1",
+        "name": "Alice Support",
+        "email": "agent@dhl-demo.com"
+      },
+      "sourceChannel": "WhatsApp",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-05-08T10:08:13.004Z",
+      "overdueAt": "2026-05-08T10:08:13.004Z",
+      "legalWarningAt": "2026-05-08T10:08:13.004Z",
+      "isOverdue": true,
+      "legalDeadlineWarning": true,
+      "slaRiskLevel": "overdue",
+      "escalationLevel": 1,
+      "claimStatus": "",
+      "claimAmountSuggested": 0,
+      "suggestedCompensation": 0,
+      "compensationRuleRef": "rule_delay_v1",
+      "compensationExplanation": "Delay cases suggest a shipping-fee-based goodwill compensation.",
+      "insured": false,
+      "shippingFee": 0,
+      "declaredValue": 0,
+      "customerName": "email dated",
+      "customerContact": "message from recipient says,",
+      "orderNumber": "",
+      "trackingNumber": "",
+      "addressFragment": "change for shipment MY44567789",
+      "customerSentiment": "negative",
+      "priorityHint": "Critical",
+      "translations": {},
+      "specialIssueReason": "",
+      "flaggedReason": "",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": [
+          {
+            "level": "info",
+            "type": "knowledge_link",
+            "message": "Linked to 4 published knowledge item(s) for reviewer validation.",
+            "evidence": "Address issue handling, Delay case follow-up reply, Damaged parcel claim checklist, Lost parcel compensation rule"
+          }
+        ],
+        "linkedKnowledge": [
+          {
+            "id": "kb_1004",
+            "title": "Address issue handling",
+            "kind": "faq",
+            "status": "published",
+            "score": 11,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "address",
+              "address",
+              "address",
+              "courier",
+              "still",
+              "delivery"
+            ]
+          },
+          {
+            "id": "kb_1001",
+            "title": "Delay case follow-up reply",
+            "kind": "standard_reply",
+            "status": "published",
+            "score": 8,
+            "reason": "Incident type match + keyword overlap",
+            "matchedKeywords": [
+              "delay",
+              "delay",
+              "update",
+              "delay",
+              "delay"
+            ]
+          },
+          {
+            "id": "kb_1002",
+            "title": "Damaged parcel claim checklist",
+            "kind": "faq",
+            "status": "published",
+            "score": 3,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "collected",
+              "delivery",
+              "warehouse"
+            ]
+          },
+          {
+            "id": "kb_1003",
+            "title": "Lost parcel compensation rule",
+            "kind": "compensation_rule",
+            "status": "published",
+            "score": 1,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "shipment"
+            ]
+          }
+        ]
+      },
+      "duplicateHash": "21c2ca09ca6ff2864f819bf2a2eb28a8493b1422357e44147f264c0f69355d60",
+      "history": [
+        {
+          "timestamp": "2026-05-01T10:08:13.004Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Alice Support",
+          "notes": "Report saved as draft."
+        },
+        {
+          "timestamp": "2026-05-01T10:10:05.345Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Check the latest tracking scan and confirm where the parcel was last seen. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T10:10:06.636Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Contact the responsible hub or team and request a clear action update. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T10:10:07.032Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Reply to the customer with the next step and expected follow-up time. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T10:10:07.409Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Escalate to a supervisor immediately if there is a loss risk or severe complaint. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T10:10:34.956Z",
+          "action": "status_changed",
+          "from": "draft",
+          "to": "special_issue",
+          "actor": "Brian Review",
+          "notes": "qqq"
+        },
+        {
+          "timestamp": "2026-05-01T10:11:25.428Z",
+          "action": "status_changed",
+          "from": "special_issue",
+          "to": "reviewed",
+          "actor": "Maya Manager",
+          "notes": "Confirmed resolved by manager."
+        }
+      ],
+      "handlingNotes": [],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": true,
+      "managerAlerted": true,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "",
+      "reviewedAt": "2026-05-01T10:11:25.428Z",
+      "version": 7,
+      "createdAt": "2026-05-01T10:08:13.004Z",
+      "updatedAt": "2026-05-01T10:11:25.428Z"
+    },
+    {
+      "id": "inc_96f4f2f4",
+      "title": "Delivery delay",
+      "summary": "Incoming email from customer on March with subject: Damaged parcel received unacceptable condition. Customer attaches images showing crushed DHL box, torn side panels, and bubble wrap exposed. Product inside appears to be coffee machine (customer did not confi",
+      "description": "Incoming email from customer on\nMarch with subject: Damaged parcel received unacceptable condition.\nCustomer attaches\nimages showing\ncrushed DHL box, torn side panels, and bubble wrap exposed.\nProduct inside appears to be\ncoffee machine (customer did not confirm brand).\nEmail body states shipment MY987623400 arrived two days late and external box was already damaged when handed over.\nCustomer did not reject delivery because courier mentioned cannot take back once scanned.\nAfter opening the box, customer noticed water leakage marks and dents on the machine casing.\nInternal Teams chat between delivery partner and hub supervisor mentions: Package already dented when offloaded from linehaul, maybe stacking issue.\nAnother message says, No exception scanned at hub, driver might have forgotten.\nCall center notes say customer demanded replacement or refund and is threatening to post photos on social media.\nAgent marked case as damage investigation needed but forgot to tag the insurance/claims team.\nHandwritten warehouse remark uploaded later reads: Inbound pallet unstable, one carton collapsed, taped back.\nNo pallet ID referenced.\nIssue involves late delivery, damaged item, missing exception scan, and complaint escalation.\nMultiple teams involved but no clear timeline or responsible department.\nPriority unclear.",
+      "incidentType": "Delay",
+      "priority": "Critical",
+      "status": "reviewed",
+      "department": "Operations",
+      "tags": [
+        "incoming",
+        "email",
+        "from",
+        "customer",
+        "march",
+        "with",
+        "subject",
+        "damaged"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Check the latest tracking scan and confirm where the parcel was last seen.",
+          "completed": true,
+          "completedAt": "2026-05-01T10:22:56.742Z"
+        },
+        {
+          "id": "step_2",
+          "text": "Contact the responsible hub or team and request a clear action update.",
+          "completed": false,
+          "completedAt": null
+        },
+        {
+          "id": "step_3",
+          "text": "Reply to the customer with the next step and expected follow-up time.",
+          "completed": true,
+          "completedAt": "2026-05-01T10:22:57.263Z"
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att_5ihgo1zr",
+          "originalName": "Incoming email from customer on 22.txt",
+          "filename": "1777630704225-697049206.txt",
+          "mimeType": "text/plain",
+          "size": 1389,
+          "url": "/uploads/1777630704225-697049206.txt",
+          "category": "file",
+          "extractedTextPreview": "Incoming email from customer on March with subject: Damaged parcel received unacceptable condition. Customer attaches images showing crushed DHL box, torn side panels, and bubble wrap exposed. Product inside appears to be coffee machine (cu",
+          "imageAnalysis": null,
+          "relativePath": "Incoming email from customer on 22.txt"
+        }
+      ],
+      "createdBy": {
+        "id": "u1",
+        "name": "Alice Support",
+        "email": "agent@dhl-demo.com"
+      },
+      "sourceChannel": "Email",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-05-08T10:18:47.573Z",
+      "overdueAt": "2026-05-08T10:18:47.573Z",
+      "legalWarningAt": "2026-05-08T10:18:47.573Z",
+      "isOverdue": true,
+      "legalDeadlineWarning": true,
+      "slaRiskLevel": "overdue",
+      "escalationLevel": 1,
+      "claimStatus": "",
+      "claimAmountSuggested": 0,
+      "suggestedCompensation": 0,
+      "compensationRuleRef": "rule_delay_v1",
+      "compensationExplanation": "Delay cases suggest a shipping-fee-based goodwill compensation.",
+      "insured": false,
+      "shippingFee": 0,
+      "declaredValue": 0,
+      "customerName": "attaches",
+      "customerContact": "987623400",
+      "orderNumber": "",
+      "trackingNumber": "",
+      "addressFragment": "",
+      "customerSentiment": "negative",
+      "priorityHint": "Critical",
+      "translations": {},
+      "specialIssueReason": "",
+      "flaggedReason": "",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": [
+          {
+            "level": "info",
+            "type": "knowledge_link",
+            "message": "Linked to 4 published knowledge item(s) for reviewer validation.",
+            "evidence": "Damaged parcel claim checklist, Delay case follow-up reply, Address issue handling, Lost parcel compensation rule"
+          }
+        ],
+        "linkedKnowledge": [
+          {
+            "id": "kb_1002",
+            "title": "Damaged parcel claim checklist",
+            "kind": "faq",
+            "status": "published",
+            "score": 11,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "damaged",
+              "damaged",
+              "damage",
+              "photos",
+              "item",
+              "delivery"
+            ]
+          },
+          {
+            "id": "kb_1001",
+            "title": "Delay case follow-up reply",
+            "kind": "standard_reply",
+            "status": "published",
+            "score": 11,
+            "reason": "Incident type match + keyword overlap",
+            "matchedKeywords": [
+              "delay",
+              "case",
+              "when",
+              "delay",
+              "confirm",
+              "scan"
+            ]
+          },
+          {
+            "id": "kb_1004",
+            "title": "Address issue handling",
+            "kind": "faq",
+            "status": "published",
+            "score": 8,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "issue",
+              "issue",
+              "escalation",
+              "courier",
+              "cannot",
+              "delivery"
+            ]
+          },
+          {
+            "id": "kb_1005",
+            "title": "Special issue closure template",
+            "kind": "standard_reply",
+            "status": "draft",
+            "score": 6,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "issue",
+              "when",
+              "issue",
+              "issue",
+              "after",
+              "issue"
+            ]
+          },
+          {
+            "id": "kb_1003",
+            "title": "Lost parcel compensation rule",
+            "kind": "compensation_rule",
+            "status": "published",
+            "score": 4,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "shipment",
+              "insurance",
+              "multiple",
+              "case"
+            ]
+          }
+        ]
+      },
+      "duplicateHash": "ec3c6c67e6a546009687418ee51453abdcf275b4f4ca9c512fae482f06182301",
+      "history": [
+        {
+          "timestamp": "2026-05-01T10:18:47.573Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Alice Support",
+          "notes": "Report saved as draft."
+        },
+        {
+          "timestamp": "2026-05-01T10:21:12.889Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Check the latest tracking scan and confirm where the parcel was last seen. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T10:21:14.121Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Contact the responsible hub or team and request a clear action update. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T10:21:14.547Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Reply to the customer with the next step and expected follow-up time. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T10:21:40.670Z",
+          "action": "status_changed",
+          "from": "draft",
+          "to": "special_issue",
+          "actor": "Brian Review",
+          "notes": "qqqq"
+        },
+        {
+          "timestamp": "2026-05-01T10:22:52.600Z",
+          "action": "step_updated",
+          "from": "special_issue",
+          "to": "special_issue",
+          "actor": "Maya Manager",
+          "notes": "Reply to the customer with the next step and expected follow-up time. marked as incomplete."
+        },
+        {
+          "timestamp": "2026-05-01T10:22:52.986Z",
+          "action": "step_updated",
+          "from": "special_issue",
+          "to": "special_issue",
+          "actor": "Maya Manager",
+          "notes": "Contact the responsible hub or team and request a clear action update. marked as incomplete."
+        },
+        {
+          "timestamp": "2026-05-01T10:22:53.345Z",
+          "action": "step_updated",
+          "from": "special_issue",
+          "to": "special_issue",
+          "actor": "Maya Manager",
+          "notes": "Check the latest tracking scan and confirm where the parcel was last seen. marked as incomplete."
+        },
+        {
+          "timestamp": "2026-05-01T10:22:56.742Z",
+          "action": "step_updated",
+          "from": "special_issue",
+          "to": "special_issue",
+          "actor": "Maya Manager",
+          "notes": "Check the latest tracking scan and confirm where the parcel was last seen. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T10:22:57.263Z",
+          "action": "step_updated",
+          "from": "special_issue",
+          "to": "special_issue",
+          "actor": "Maya Manager",
+          "notes": "Reply to the customer with the next step and expected follow-up time. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-01T10:22:58.119Z",
+          "action": "status_changed",
+          "from": "special_issue",
+          "to": "reviewed",
+          "actor": "Maya Manager",
+          "notes": "Confirmed resolved by manager."
+        },
+        {
+          "timestamp": "2026-05-01T12:38:57.195Z",
+          "action": "status_changed",
+          "from": "reviewed",
+          "to": "reviewed",
+          "actor": "Maya Manager",
+          "notes": "Confirmed resolved by manager."
+        }
+      ],
+      "handlingNotes": [],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": true,
+      "managerAlerted": true,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "",
+      "reviewedAt": "2026-05-01T12:38:57.195Z",
+      "version": 12,
+      "createdAt": "2026-05-01T10:18:47.573Z",
+      "updatedAt": "2026-05-01T12:38:57.195Z"
+    },
+    {
+      "id": "inc_fc8ed93e",
+      "title": "Delivery delay",
+      "summary": "Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDRESS ASAP. System sho",
+      "description": "Customer email dated\nMay requesting urgent address change for shipment MY44567789.\nOriginal address was residential in Shah Alam, new address communicated via email is customers office in PJ.\nEmail subject reads: PLEASE UPDATE DELIVERY ADDRESS ASAP.\nSystem shows address update was never applied.\nParcel delivered to old address on\nMay and signed by unknown person.\nWhatsApp message from recipient says,\nalready told agent yesterday to change address, why still sent there\nPhone log from support agent indicates\ncall on\nMay where agent noted address change requested escalate to ops.\nNo ticket was created.\nWarehouse handwritten note: Address updated verbally\nNot in system.\nCustomer now claims parcel missing and DHL responsible.\nCustomer also asks why email was ignored.\nData spread across email, WhatsApp, call notes, and physical handwritten notes.",
+      "incidentType": "Delay",
+      "priority": "Critical",
+      "status": "special_issue",
+      "department": "Operations",
+      "tags": [
+        "customer",
+        "email",
+        "dated",
+        "may",
+        "requesting",
+        "urgent",
+        "address",
+        "change"
+      ],
+      "steps": [
+        {
+          "id": "step_1",
+          "text": "Check the latest tracking scan and confirm where the parcel was last seen.",
+          "completed": true,
+          "completedAt": "2026-05-24T05:09:00.934Z"
+        },
+        {
+          "id": "step_2",
+          "text": "Contact the responsible hub or team and request a clear action update.",
+          "completed": true,
+          "completedAt": "2026-05-24T05:09:01.707Z"
+        },
+        {
+          "id": "step_3",
+          "text": "Reply to the customer with the next step and expected follow-up time.",
+          "completed": true,
+          "completedAt": "2026-05-24T05:09:02.179Z"
+        },
+        {
+          "id": "step_4",
+          "text": "Escalate to a supervisor immediately if there is a loss risk or severe complaint.",
+          "completed": true,
+          "completedAt": "2026-05-24T05:09:02.629Z"
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att_fype29o6",
+          "originalName": "Customer email dated 5 May requesti.txt",
+          "filename": "1779599246985-950092048.txt",
+          "mimeType": "text/plain",
+          "size": 904,
+          "url": "/uploads/1779599246985-950092048.txt",
+          "category": "file",
+          "extractedTextPreview": "Customer email dated May requesting urgent address change for shipment MY44567789. Original address was residential in Shah Alam, new address communicated via email is customers office in PJ. Email subject reads: PLEASE UPDATE DELIVERY ADDR",
+          "imageAnalysis": null,
+          "relativePath": "Customer email dated 5 May requesti.txt"
+        },
+        {
+          "id": "att_k0ods84j",
+          "originalName": "Customer WhatsApp message complains.txt",
+          "filename": "1779599365319-252653451.txt",
+          "mimeType": "text/plain",
+          "size": 358,
+          "url": "/uploads/1779599365319-252653451.txt",
+          "category": "file",
+          "extractedTextPreview": "Customer WhatsApp message complains courier collected RM450 COD instead of RM250 shown on invoice. Customer attached photo of handwritten receipt. Email from finance later says system reflects RM450 COD amount. Warehouse note: COD sticker u",
+          "imageAnalysis": null,
+          "relativePath": "Customer WhatsApp message complains.txt"
+        }
+      ],
+      "createdBy": {
+        "id": "u1",
+        "name": "Alice Support",
+        "email": "agent@dhl-demo.com"
+      },
+      "sourceChannel": "WhatsApp",
+      "sourceLanguage": "en",
+      "slaDeadline": "2026-05-31T05:07:34.413Z",
+      "overdueAt": "2026-05-31T05:07:34.413Z",
+      "legalWarningAt": "2026-05-31T05:07:34.413Z",
+      "isOverdue": false,
+      "legalDeadlineWarning": false,
+      "slaRiskLevel": "normal",
+      "escalationLevel": 0,
+      "claimStatus": "",
+      "claimAmountSuggested": 0,
+      "suggestedCompensation": 0,
+      "compensationRuleRef": "rule_delay_v1",
+      "compensationExplanation": "Delay cases suggest a shipping-fee-based goodwill compensation.",
+      "insured": false,
+      "shippingFee": 0,
+      "declaredValue": 0,
+      "customerName": "email dated",
+      "customerContact": "message from recipient says,",
+      "orderNumber": "",
+      "trackingNumber": "",
+      "addressFragment": "change for shipment MY44567789",
+      "customerSentiment": "neutral",
+      "priorityHint": "Critical",
+      "translations": {},
+      "specialIssueReason": "1111",
+      "flaggedReason": "1111",
+      "aiMeta": {
+        "language": "en",
+        "conflictWarnings": [
+          {
+            "level": "info",
+            "type": "knowledge_link",
+            "message": "Linked to 4 published knowledge item(s) for reviewer validation.",
+            "evidence": "Address issue handling, Delay case follow-up reply, Damaged parcel claim checklist, Lost parcel compensation rule"
+          }
+        ],
+        "linkedKnowledge": [
+          {
+            "id": "kb_1004",
+            "title": "Address issue handling",
+            "kind": "faq",
+            "status": "published",
+            "score": 10,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "address",
+              "address",
+              "address",
+              "still",
+              "delivery",
+              "address"
+            ]
+          },
+          {
+            "id": "kb_1001",
+            "title": "Delay case follow-up reply",
+            "kind": "standard_reply",
+            "status": "published",
+            "score": 8,
+            "reason": "Incident type match + keyword overlap",
+            "matchedKeywords": [
+              "delay",
+              "delay",
+              "update",
+              "delay",
+              "delay"
+            ]
+          },
+          {
+            "id": "kb_1002",
+            "title": "Damaged parcel claim checklist",
+            "kind": "faq",
+            "status": "published",
+            "score": 2,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "delivery",
+              "warehouse"
+            ]
+          },
+          {
+            "id": "kb_1003",
+            "title": "Lost parcel compensation rule",
+            "kind": "compensation_rule",
+            "status": "published",
+            "score": 1,
+            "reason": "Keyword overlap",
+            "matchedKeywords": [
+              "shipment"
+            ]
+          }
+        ]
+      },
+      "duplicateHash": "b8b932e5f12acd328b369f527d6f057a81a81b4c6321281c30d2b5b9e6db3cac",
+      "history": [
+        {
+          "timestamp": "2026-05-24T05:07:34.413Z",
+          "action": "created",
+          "from": null,
+          "to": "draft",
+          "actor": "Alice Support",
+          "notes": "Report saved as draft."
+        },
+        {
+          "timestamp": "2026-05-24T05:09:00.934Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Check the latest tracking scan and confirm where the parcel was last seen. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-24T05:09:01.707Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Contact the responsible hub or team and request a clear action update. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-24T05:09:02.179Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Reply to the customer with the next step and expected follow-up time. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-24T05:09:02.629Z",
+          "action": "step_updated",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "Escalate to a supervisor immediately if there is a loss risk or severe complaint. marked as completed."
+        },
+        {
+          "timestamp": "2026-05-24T05:09:25.328Z",
+          "action": "attachment_added",
+          "from": "draft",
+          "to": "draft",
+          "actor": "Brian Review",
+          "notes": "1 attachment(s) uploaded."
+        },
+        {
+          "timestamp": "2026-05-24T05:09:25.340Z",
+          "action": "status_changed",
+          "from": "draft",
+          "to": "special_issue",
+          "actor": "Brian Review",
+          "notes": "1111"
+        }
+      ],
+      "handlingNotes": [],
+      "knowledgeCandidate": false,
+      "reviewerAlerted": false,
+      "managerAlerted": false,
+      "portalFeedback": null,
+      "rpa": null,
+      "duplicateCheck": null,
+      "sourceFile": "",
+      "resolvedAt": "",
+      "reviewedAt": "",
+      "version": 7,
+      "createdAt": "2026-05-24T05:07:34.413Z",
+      "updatedAt": "2026-05-24T05:09:25.340Z"
+    }
+  ],
+  "automationLogs": [
+    {
+      "id": "log_rpa_visible_demo",
+      "runAt": "2026-05-01T02:30:00.000Z",
+      "source": "Google Drive",
+      "status": "Success",
+      "created": 1,
+      "updated": 1,
+      "duplicates": 1,
+      "failed": 0,
+      "details": [
+        "File damage_photo_001.jpg -> Not Duplicate -> Draft created",
+        "File damage_photo_old.jpg -> Duplicate -> Skipped",
+        "Summary email sent to admin@dhl.com"
+      ],
+      "executionLines": [
+        "[INFO] Reading files from Google Drive intake folder",
+        "[INFO] File found: damage_photo_001.jpg",
+        "[INFO] Duplicate check passed",
+        "[INFO] Creating incident in web application",
+        "[INFO] Uploading attachment metadata",
+        "[INFO] Updating status to draft",
+        "[INFO] Writing logs",
+        "[INFO] Sending summary email to admin@dhl.com"
+      ],
+      "screenshotUrl": "",
+      "logFileUrl": "/rpa-artifacts/logs/latest-demo-run.log",
+      "summaryEmail": {
+        "sent": true,
+        "to": "admin@dhl.com",
+        "subject": "DHL Incident RPA Execution Summary",
+        "created": 1,
+        "updated": 1,
+        "duplicates": 1,
+        "failed": 0,
+        "sentAt": "2026-05-01T02:30:10.000Z"
+      },
+      "actor": "System Bot",
+      "rpaActivities": [
+        {
+          "step": "Use Application/Browser",
+          "activity": "UiPath Use Application/Browser",
+          "evidence": "Opens secured web app"
+        },
+        {
+          "step": "HTTP Request Activity",
+          "activity": "UiPath HTTP Request",
+          "evidence": "Login, create incident, update status, write automation log"
+        },
+        {
+          "step": "Google Drive Activity",
+          "activity": "UiPath Google Workspace Drive",
+          "evidence": "DHL Incident Intake"
+        },
+        {
+          "step": "Read Range / Excel",
+          "activity": "UiPath Workbook Read Range",
+          "evidence": "InputDrive/intake-manifest.xlsx"
+        },
+        {
+          "step": "SHA-256 Duplicate Check",
+          "activity": "UiPath Invoke Code / Get-FileHash",
+          "evidence": "State/processed_hashes.json last 14 days"
+        },
+        {
+          "step": "Take Screenshot -> Save Image",
+          "activity": "UiPath Take Screenshot + Save Image",
+          "evidence": "Failure screenshot visible from dashboard"
+        },
+        {
+          "step": "Send Outlook Mail Message",
+          "activity": "UiPath Send Outlook Mail Message",
+          "evidence": "admin@dhl.com"
+        }
+      ]
+    },
+    {
+      "id": "log_1001",
+      "runAt": "2026-04-20T03:45:00.000Z",
+      "created": 2,
+      "updated": 1,
+      "duplicates": 1,
+      "failed": 0,
+      "details": [
+        "Processed Google Drive intake folder",
+        "Skipped one duplicate by hash"
+      ],
+      "actor": "System Bot",
+      "rpaActivities": [
+        {
+          "step": "Use Application/Browser",
+          "activity": "UiPath Use Application/Browser",
+          "evidence": "Opens secured web app"
+        },
+        {
+          "step": "HTTP Request Activity",
+          "activity": "UiPath HTTP Request",
+          "evidence": "Login, create incident, update status, write automation log"
+        },
+        {
+          "step": "Google Drive Activity",
+          "activity": "UiPath Google Workspace Drive",
+          "evidence": "DHL Incident Intake"
+        },
+        {
+          "step": "Read Range / Excel",
+          "activity": "UiPath Workbook Read Range",
+          "evidence": "InputDrive/intake-manifest.xlsx"
+        },
+        {
+          "step": "SHA-256 Duplicate Check",
+          "activity": "UiPath Invoke Code / Get-FileHash",
+          "evidence": "State/processed_hashes.json last 14 days"
+        },
+        {
+          "step": "Take Screenshot -> Save Image",
+          "activity": "UiPath Take Screenshot + Save Image",
+          "evidence": "Failure screenshot visible from dashboard"
+        },
+        {
+          "step": "Send Outlook Mail Message",
+          "activity": "UiPath Send Outlook Mail Message",
+          "evidence": "admin@dhl.com"
+        }
+      ]
+    }
+  ],
+  "knowledgeBase": [
+    {
+      "id": "kb_1002",
+      "title": "Damaged parcel claim checklist",
+      "question": "What documents should be collected for a damaged parcel claim?",
+      "answer": "Collect damage photos, proof of item value, proof of delivery or signature image, and any warehouse or handling record that explains the damage point.",
+      "kind": "faq",
+      "status": "published",
+      "incidentType": "Damaged",
+      "keywords": [
+        "damaged",
+        "claim",
+        "photos",
+        "proof of value"
+      ],
+      "linkedIncidentIds": [
+        "inc_1002"
+      ],
+      "source": "Operations Manager",
+      "usageCount": 4,
+      "createdBy": "Maya Manager",
+      "createdAt": "2026-04-19T09:00:00.000Z",
+      "updatedAt": "2026-04-19T09:00:00.000Z"
+    },
+    {
+      "id": "kb_1001",
+      "title": "Delay case follow-up reply",
+      "question": "How should we reply to a customer when a parcel is delayed?",
+      "answer": "Acknowledge the delay, confirm the latest scan, share the current follow-up action, and provide the next promised update time.",
+      "kind": "standard_reply",
+      "status": "published",
+      "incidentType": "Delay",
+      "keywords": [
+        "delay",
+        "tracking",
+        "customer reply"
+      ],
+      "linkedIncidentIds": [
+        "inc_1001"
+      ],
+      "source": "Operations Manager",
+      "usageCount": 6,
+      "createdBy": "Maya Manager",
+      "createdAt": "2026-04-18T10:00:00.000Z",
+      "updatedAt": "2026-04-18T10:00:00.000Z"
+    },
+    {
+      "id": "kb_1004",
+      "title": "Address issue handling",
+      "question": "How should an address issue be handled before escalation?",
+      "answer": "Verify the address fragment, postcode, and contact number with the customer first. If the courier still cannot attempt delivery, correct the address in the system and advise the next delivery window.",
+      "kind": "faq",
+      "status": "published",
+      "incidentType": "Address Issue",
+      "keywords": [
+        "address",
+        "postcode",
+        "contact"
+      ],
+      "linkedIncidentIds": [
+        "inc_1003"
+      ],
+      "source": "Operations Manager",
+      "usageCount": 5,
+      "createdBy": "Maya Manager",
+      "createdAt": "2026-04-17T13:00:00.000Z",
+      "updatedAt": "2026-04-17T13:00:00.000Z"
+    },
+    {
+      "id": "kb_1003",
+      "title": "Lost parcel compensation rule",
+      "question": "How is a lost parcel compensation suggestion calculated?",
+      "answer": "If the shipment is insured, use the declared value as the baseline. Without insurance, use the declared value cap or a multiple of the shipping fee, then review the final case manually.",
+      "kind": "compensation_rule",
+      "status": "published",
+      "incidentType": "Lost",
+      "keywords": [
+        "lost",
+        "compensation",
+        "insured",
+        "declared value"
+      ],
+      "linkedIncidentIds": [],
+      "source": "Compensation Rule Base",
+      "usageCount": 3,
+      "createdBy": "Maya Manager",
+      "createdAt": "2026-04-17T12:00:00.000Z",
+      "updatedAt": "2026-04-17T12:00:00.000Z"
+    },
+    {
+      "id": "kb_1005",
+      "title": "Special issue closure template",
+      "question": "When can a special issue be closed by a manager?",
+      "answer": "A special issue can be closed after the root cause has been reviewed, the final action or compensation decision has been documented, and the customer-facing resolution has been confirmed.",
+      "kind": "standard_reply",
+      "status": "draft",
+      "incidentType": "Other",
+      "keywords": [
+        "special issue",
+        "manager",
+        "closure"
+      ],
+      "linkedIncidentIds": [
+        "inc_1004"
+      ],
+      "source": "Resolved incident auto-capture",
+      "usageCount": 0,
+      "createdBy": "System Bot",
+      "createdAt": "2026-04-20T11:00:00.000Z",
+      "updatedAt": "2026-04-20T11:00:00.000Z"
+    }
+  ],
+  "automationSettings": {
+    "sourceType": "Google Drive",
+    "googleDriveFolderName": "DHL Incident Intake",
+    "googleDriveFolderUrl": "https://drive.google.com/drive/folders/demo-dhl-incident-intake",
+    "googleDriveFolderId": "demo-dhl-incident-intake",
+    "googleAccountEmail": "rpa.drive@dhl-demo.com",
+    "connectedEmail": "incident.intake@dhl-demo.com",
+    "adminEmail": "admin@dhl.com",
+    "emailMode": "Demo SMTP Record",
+    "smtpHost": "smtp.gmail.com",
+    "smtpPort": "587",
+    "smtpUser": "incident.intake@dhl-demo.com",
+    "smtpSecure": false,
+    "driveAccessMode": "Google Drive API + UiPath Google Drive Scope",
+    "googleOAuthStatus": "Not Connected",
+    "googleOAuthEmail": "",
+    "googleOAuthConnectedAt": "",
+    "googleLastSyncAt": "",
+    "googleLastFiles": [],
+    "googleTokens": null,
+    "excelManifestPath": "InputDrive/intake-manifest.xlsx",
+    "lastUpdatedAt": "2026-05-01T00:00:00.000Z",
+    "lastUpdatedBy": "System Seed"
+  }
+}
